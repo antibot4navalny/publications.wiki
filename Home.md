@@ -1,1 +1,2 @@
-Welcome to the publications wiki!
+# Оглавление
+1. [["Анонимные сатирики" — постоянные ссылки|сатирики-permalinks]]
