@@ -1,19 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 * [Вестник Стабильности (vestnik_stab)](http://twiter.com/vestnik_stab) — http://twiter.com/intent/user?user_id=898097870
 * [Тётя Роза (anakoyher)](http://twiter.com/anakoyher) — http://twiter.com/intent/user?user_id=2296219634
 * [Уголок Циника (cynicarea)](http://twiter.com/cynicarea) — http://twiter.com/intent/user?user_id=547620363
